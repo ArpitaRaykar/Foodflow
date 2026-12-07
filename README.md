@@ -32,8 +32,7 @@ FoodFlow Analytics is a data analytics project designed to analyze food delivery
 5. Create visualizations.
 6. Interpret the results.
 
-## Visualizations
-Add your project charts and screenshots here.
+
 
 ## Conclusion
 FoodFlow Analytics helps understand food delivery performance, revenue patterns, and operational efficiency using big data analytics.
